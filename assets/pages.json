@@ -36,6 +36,18 @@
   "k": "wiki seite schreiben word formatierung vorlage beispiel überschrift bilder datei 03 wikiseite"
  },
  {
+  "t": "Druckoptionen einstellen",
+  "u": "windows/druckoptionen-einstellen.html",
+  "s": "Hier lernst du wie du, richtig druckst und Druckoptionen auswählst.",
+  "k": "druckoptionen einstellen drucken"
+ },
+ {
+  "t": "Ordner anlegen",
+  "u": "windows/ordner-anlegen.html",
+  "s": "Ein Ordner dient dazu, Dateien übersichtlich auf deinem Computer zu sortieren.",
+  "k": "ordner anlegen"
+ },
+ {
   "t": "Datei speichern",
   "u": "windows/datei-speichern.html",
   "s": "Wie man eine Datei richtig speichert und wieder findet.",
@@ -60,12 +72,6 @@
   "k": "datei umbenennen dateiname namensregel f2 kürzel version windows"
  },
  {
-  "t": "Ordner anlegen",
-  "u": "themen/ordner-anlegen.html",
-  "s": "Offenes Thema (Windows): Einen neuen Ordner anlegen, sinnvoll benennen und eine Datei darin ablegen.",
-  "k": "ordner anlegen neuer ordner explorer benennen windows"
- },
- {
   "t": "Datei in Teams hochladen",
   "u": "themen/datei-in-teams-hochladen.html",
   "s": "Offenes Thema (Windows): Eine Datei in Teams im richtigen Ordner ablegen und prüfen, dass sie da ist.",
@@ -76,12 +82,6 @@
   "u": "themen/kopieren-ausschneiden-einfuegen.html",
   "s": "Offenes Thema (Windows): Mit Tastenkürzeln Text und Dateien schnell kopieren, verschieben und einfügen.",
   "k": "kopieren ausschneiden einfügen strg c v x z tastenkürzel zwischenablage windows"
- },
- {
-  "t": "Druckoptionen einstellen",
-  "u": "themen/druckoptionen-einstellen.html",
-  "s": "Offenes Thema (Windows): Vor dem Drucken die richtigen Einstellungen wählen: beidseitig, Farbe oder Schwarzweiß und mehr.",
-  "k": "drucken drucker druckoptionen beidseitig farbe schwarzweiß kopien seiten hochformat querformat vorschau strg p windows"
  },
  {
   "t": "Text formatieren: fett, kursiv, unterstrichen",
@@ -120,6 +120,24 @@
   "k": "word serienbrief seriendruck felder empfänger sendungen vorschau word"
  },
  {
+  "t": "Inhaltsverzeichnis erstellen",
+  "u": "themen/inhaltsverzeichnis-erstellen.html",
+  "s": "Offenes Thema (Word): Für Fortgeschrittene: Ein automatisches Inhaltsverzeichnis einfügen und aktualisieren.",
+  "k": "word inhaltsverzeichnis überschrift formatvorlage referenzen aktualisieren word"
+ },
+ {
+  "t": "Formatvorlagen nutzen und anpassen",
+  "u": "themen/formatvorlagen-nutzen.html",
+  "s": "Offenes Thema (Word): Für Fortgeschrittene: Texte einheitlich gestalten, indem man Formatvorlagen anwendet und ändert.",
+  "k": "word formatvorlage ändern eigene vorlage einheitlich word"
+ },
+ {
+  "t": "Kopfzeile, Fußzeile und Seitenzahlen",
+  "u": "themen/kopf-und-fusszeile.html",
+  "s": "Offenes Thema (Word): Für Fortgeschrittene: Seitenzahlen und Angaben einfügen, die auf jeder Seite stehen.",
+  "k": "word kopfzeile fußzeile seitenzahlen erste seite anders word"
+ },
+ {
   "t": "Daten eingeben und Spalten anpassen",
   "u": "themen/daten-eingeben-und-spalten-anpassen.html",
   "s": "Offenes Thema (Excel): Eine kleine Tabelle eingeben und lesbar machen.",
@@ -156,6 +174,24 @@
   "k": "excel diagrammarten säulen balken linie kreis diagrammtyp ändern excel"
  },
  {
+  "t": "Relativer und absoluter Bezug",
+  "u": "themen/relativer-und-absoluter-bezug.html",
+  "s": "Offenes Thema (Excel): Für Fortgeschrittene: Verstehen, wie sich Zellbezüge beim Ziehen von Formeln verhalten, und das $-Zeichen richtig einsetzen.",
+  "k": "excel relativer absoluter bezug dollar f4 formel ziehen excel"
+ },
+ {
+  "t": "WENN-Funktion",
+  "u": "themen/wenn-funktion.html",
+  "s": "Offenes Thema (Excel): Für Fortgeschrittene: Excel entscheiden lassen: Je nach Bedingung erscheint ein anderes Ergebnis.",
+  "k": "excel wenn funktion bedingung formel excel"
+ },
+ {
+  "t": "Daten sortieren und filtern",
+  "u": "themen/sortieren-und-filtern.html",
+  "s": "Offenes Thema (Excel): Für Fortgeschrittene: Große Tabellen ordnen und nur die Zeilen anzeigen, die man braucht.",
+  "k": "excel sortieren filtern daten tabelle excel"
+ },
+ {
   "t": "Animation Erscheinen und Verschwinden",
   "u": "themen/animation-erscheinen-und-verschwinden.html",
   "s": "Offenes Thema (PowerPoint): Ein Objekt per Klick auf der Folie erscheinen und wieder verschwinden lassen.",
@@ -172,6 +208,24 @@
   "u": "themen/gestaltungsprinzipien.html",
   "s": "Offenes Thema (Gestaltung): Zeigen, nach welchen Regeln man Dokumente und Folien übersichtlich und schön gestaltet.",
   "k": "gestaltung gestaltungsprinzipien layout übersichtlich schrift farbe abstand ausrichtung gestaltung"
+ },
+ {
+  "t": "Erweiterte Animationen",
+  "u": "themen/erweiterte-animationen.html",
+  "s": "Offenes Thema (PowerPoint): Für Fortgeschrittene: Mehrere Animationen zeitlich aufeinander abstimmen.",
+  "k": "powerpoint animation animationsbereich pfad dauer verzögerung powerpoint"
+ },
+ {
+  "t": "Folienmaster",
+  "u": "themen/folienmaster.html",
+  "s": "Offenes Thema (PowerPoint): Für Fortgeschrittene: Das Aussehen aller Folien an einer Stelle festlegen.",
+  "k": "powerpoint folienmaster design layout logo powerpoint"
+ },
+ {
+  "t": "Verlinkungen und Aktionsschaltflächen",
+  "u": "themen/verlinkungen-und-aktionen.html",
+  "s": "Offenes Thema (PowerPoint): Für Fortgeschrittene: In der Präsentation per Klick zu anderen Folien oder Seiten springen.",
+  "k": "powerpoint link hyperlink aktionsschaltfläche springen powerpoint"
  },
  {
   "t": "Bild zuschneiden",
