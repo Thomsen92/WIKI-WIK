@@ -36,6 +36,24 @@
   "k": "wiki seite schreiben word formatierung vorlage beispiel überschrift bilder datei 03 wikiseite"
  },
  {
+  "t": "Kopieren, Ausschneiden und Einfügen",
+  "u": "windows/kopieren-ausschneiden-einfuegen.html",
+  "s": "Wie man richtig Kopiert, Ausschneidet und Einfügt!",
+  "k": "kopieren ausschneiden und einfügen"
+ },
+ {
+  "t": "Schriftart, Schriftgröße und Schriftfarbe",
+  "u": "word/schriftart-schriftgroesse-schriftfarbe.html",
+  "s": "Es sollte den Leuten zeigen wie man Schriftart, Schriftgröße und Schriftfarbe ändert.",
+  "k": "schriftart schriftgröße und schriftfarbe"
+ },
+ {
+  "t": "Bild in Word einfügen",
+  "u": "word/bild-in-word-einfuegen.html",
+  "s": "So fügst du ein Bild in Word ein. Und einen Screenshot",
+  "k": "bild in word einfügen"
+ },
+ {
   "t": "Druckoptionen einstellen",
   "u": "windows/druckoptionen-einstellen.html",
   "s": "Hier lernst du wie du, richtig druckst und Druckoptionen auswählst.",
@@ -78,34 +96,16 @@
   "k": "teams hochladen datei ordner wiki kanal dateien abgabe windows"
  },
  {
-  "t": "Kopieren, Ausschneiden und Einfügen",
-  "u": "themen/kopieren-ausschneiden-einfuegen.html",
-  "s": "Offenes Thema (Windows): Mit Tastenkürzeln Text und Dateien schnell kopieren, verschieben und einfügen.",
-  "k": "kopieren ausschneiden einfügen strg c v x z tastenkürzel zwischenablage windows"
- },
- {
   "t": "Text formatieren: fett, kursiv, unterstrichen",
   "u": "themen/text-formatieren-fett-kursiv-unterstrichen.html",
   "s": "Offenes Thema (Word): Einen Text mit fett, kursiv und unterstrichen hervorheben.",
   "k": "word fett kursiv unterstrichen formatieren text markieren word"
  },
  {
-  "t": "Schriftart, Schriftgröße und Schriftfarbe",
-  "u": "themen/schriftart-schriftgroesse-schriftfarbe.html",
-  "s": "Offenes Thema (Word): Schrift ändern, sodass der Text gut lesbar ist.",
-  "k": "word schriftart schriftgröße schriftfarbe lesbar word"
- },
- {
   "t": "Text ausrichten und Aufzählungen",
   "u": "themen/text-ausrichten-und-aufzaehlungen.html",
   "s": "Offenes Thema (Word): Absätze ausrichten und eine Liste mit Aufzählungszeichen anlegen.",
   "k": "word ausrichten blocksatz zentriert aufzählung nummerierung zeilenabstand absatz word"
- },
- {
-  "t": "Bild in Word einfügen",
-  "u": "themen/bild-in-word-einfuegen.html",
-  "s": "Offenes Thema (Word): Ein Bild einfügen, in der Größe anpassen und richtig platzieren.",
-  "k": "word bild einfügen größe textumbruch screenshot word"
  },
  {
   "t": "Tabelle in Word erstellen",
