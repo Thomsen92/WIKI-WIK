@@ -126,22 +126,58 @@
   "k": "diagramm erstellen"
  },
  {
+  "t": "Diagramme",
+  "u": "excel/diagramme.html",
+  "s": "Hier lernt ihr wie man in Excel Tabellen erstellt und einfügt",
+  "k": "diagramme tabelle excel"
+ },
+ {
+  "t": "In PowerPoint eine Animation hinzufügen und Entfernen",
+  "u": "powerpoint/animation-hinzufuegen-und-entfernen.html",
+  "s": "Animationen zum Erscheinen und zum Verschwinden in PowerPoint.",
+  "k": "powerpoint animation erscheinen verschwinden"
+ },
+ {
+  "t": "Serienbrief in Word: Felder aus einer Excel-Liste einfügen",
+  "u": "word/serienbrief-felder-auswaehlen.html",
+  "s": "Ein Serienbrief: Felder aus einer Excel-Liste in Word einfügen.",
+  "k": "serienbrief in word: felder aus einer excel-liste einfügen"
+ },
+ {
+  "t": "Datei in Teams hochladen",
+  "u": "windows/datei-in-teams-hochladen.html",
+  "s": "Eine Datei in Teams hochladen.",
+  "k": "datei in teams hochladen"
+ },
+ {
+  "t": "Gestaltungsregeln für Dokumente",
+  "u": "gestaltung/gestaltungsprinzipien.html",
+  "s": "Gestaltungsregeln für Word-Dokumente.",
+  "k": "gestaltungsregeln für dokumente"
+ },
+ {
+  "t": "Folienübergang",
+  "u": "powerpoint/folienuebergang.html",
+  "s": "Erklärvideo, die Wiki-Seite folgt.",
+  "k": "folienübergang"
+ },
+ {
+  "t": "Kopfzeile, Fußzeile und Seitenzahl",
+  "u": "word/kopf-und-fusszeile.html",
+  "s": "Erklärvideo, die Wiki-Seite folgt.",
+  "k": "kopfzeile, fußzeile und seitenzahl"
+ },
+ {
+  "t": "Text formatieren: fett, kursiv, unterstrichen",
+  "u": "word/text-formatieren-fett-kursiv-unterstrichen.html",
+  "s": "Erklärvideo, die Wiki-Seite folgt.",
+  "k": "text formatieren: fett, kursiv, unterstrichen"
+ },
+ {
   "t": "Datei richtig benennen",
   "u": "themen/datei-richtig-benennen.html",
   "s": "Offenes Thema (Windows): Ein Dateiname nach unserer Regel, damit jeder die Datei sofort findet.",
   "k": "datei umbenennen dateiname namensregel f2 kürzel version windows"
- },
- {
-  "t": "Datei in Teams hochladen",
-  "u": "themen/datei-in-teams-hochladen.html",
-  "s": "Offenes Thema (Windows): Eine Datei in Teams im richtigen Ordner ablegen und prüfen, dass sie da ist.",
-  "k": "teams hochladen datei ordner wiki kanal dateien abgabe windows"
- },
- {
-  "t": "Text formatieren: fett, kursiv, unterstrichen",
-  "u": "themen/text-formatieren-fett-kursiv-unterstrichen.html",
-  "s": "Offenes Thema (Word): Einen Text mit fett, kursiv und unterstrichen hervorheben.",
-  "k": "word fett kursiv unterstrichen formatieren text markieren word"
  },
  {
   "t": "Tabelle in Word erstellen",
@@ -150,22 +186,10 @@
   "k": "word tabelle einfügen zeilen spalten zellen tabellenentwurf rahmen word"
  },
  {
-  "t": "Serienbrief: Felder auswählen",
-  "u": "themen/serienbrief-felder-auswaehlen.html",
-  "s": "Offenes Thema (Word): In einem Serienbrief die Felder aus einer Liste einfügen, damit jeder Brief andere Daten bekommt.",
-  "k": "word serienbrief seriendruck felder empfänger sendungen vorschau word"
- },
- {
   "t": "Formatvorlagen nutzen und anpassen",
   "u": "themen/formatvorlagen-nutzen.html",
   "s": "Offenes Thema (Word): Für Fortgeschrittene",
   "k": "word formatvorlage ändern eigene vorlage einheitlich word"
- },
- {
-  "t": "Kopfzeile, Fußzeile und Seitenzahlen",
-  "u": "themen/kopf-und-fusszeile.html",
-  "s": "Offenes Thema (Word): Für Fortgeschrittene",
-  "k": "word kopfzeile fußzeile seitenzahlen erste seite anders word"
  },
  {
   "t": "Daten eingeben und Spalten anpassen",
@@ -196,18 +220,6 @@
   "u": "themen/relativer-und-absoluter-bezug.html",
   "s": "Offenes Thema (Excel): Für Fortgeschrittene",
   "k": "excel relativer absoluter bezug dollar f4 formel ziehen excel"
- },
- {
-  "t": "Folienübergang",
-  "u": "themen/folienuebergang.html",
-  "s": "Offenes Thema (PowerPoint): Einen Übergang zwischen Folien einstellen.",
-  "k": "powerpoint übergang folienübergang dauer präsentationsmodus f5 powerpoint"
- },
- {
-  "t": "Gestaltungsprinzipien",
-  "u": "themen/gestaltungsprinzipien.html",
-  "s": "Offenes Thema (Gestaltung): Zeigen, nach welchen Regeln man Dokumente und Folien übersichtlich und schön gestaltet.",
-  "k": "gestaltung gestaltungsprinzipien layout übersichtlich schrift farbe abstand ausrichtung gestaltung"
  },
  {
   "t": "Erweiterte Animationen",
