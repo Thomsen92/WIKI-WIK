@@ -66,22 +66,64 @@
   "k": "ordner anlegen"
  },
  {
-  "t": "Datei speichern",
+  "t": "Windows Datei speichern",
   "u": "windows/datei-speichern.html",
-  "s": "Wie man eine Datei richtig speichert und wieder findet.",
+  "s": "Wie man eine Datei richtig Speichert. Und seinen Ordner wieder Findet",
   "k": "datei speichern speichern unter durchsuchen ordner windows"
  },
  {
-  "t": "Neue Folie und Layout",
+  "t": "In PowerPoint Folien einfügen und das Layout ändern",
   "u": "powerpoint/neue-folie-und-layout.html",
-  "s": "Folie hinzufügen (Strg + M) und Layout wechseln.",
+  "s": "Wie du in PowerPoint eine neue Folie hinzufügst und das passende Folienlayout auswählst.",
   "k": "powerpoint neue folie layout strg m"
  },
  {
   "t": "Text und Bild auf der Folie",
   "u": "powerpoint/text-und-bild-auf-der-folie.html",
-  "s": "Erklärvideo zu Text und Bild auf der Folie.",
+  "s": "Text und Bild auf der Folie in PowerPoint einfügen.",
   "k": "powerpoint text bild folie"
+ },
+ {
+  "t": "Summe berechnen",
+  "u": "excel/summe-berechnen.html",
+  "s": "Eine Summe in Excel berechnen.",
+  "k": "summe berechnen"
+ },
+ {
+  "t": "Text ausrichten und Aufzählungen",
+  "u": "word/text-ausrichten-und-aufzaehlungen.html",
+  "s": "Text ausrichten, Aufzählungen und Absätze in Word.",
+  "k": "text ausrichten und aufzählungen"
+ },
+ {
+  "t": "Daten sortieren und filtern",
+  "u": "excel/sortieren-und-filtern.html",
+  "s": "Eine Tabelle in Excel sortieren und filtern.",
+  "k": "daten sortieren und filtern"
+ },
+ {
+  "t": "Animation Erscheinen und Verschwinden",
+  "u": "powerpoint/animation-erscheinen-und-verschwinden.html",
+  "s": "Ein Objekt per Klick erscheinen und verschwinden lassen.",
+  "k": "animation erscheinen und verschwinden"
+ },
+ {
+  "t": "WENN Funktion",
+  "u": "excel/wenn-funktion.html",
+  "s": "Die WENN-Funktion in Excel.",
+  "k": "wenn funktion"
+ },
+ {
+  "t": "Inhaltsverzeichnis erstellen",
+  "u": "word/inhaltsverzeichnis-erstellen.html",
+  "s": "Ein Inhaltsverzeichnis in Word erstellen.",
+  "k": "inhaltsverzeichnis erstellen"
+ },
+ {
+  "t": "Diagramm erstellen",
+  "u": "excel/diagramm-erstellen.html",
+  "s": "Ein Diagramm in Excel erstellen und beschriften.",
+  "k": "diagramm erstellen"
  },
  {
   "t": "Datei richtig benennen",
@@ -102,12 +144,6 @@
   "k": "word fett kursiv unterstrichen formatieren text markieren word"
  },
  {
-  "t": "Text ausrichten und Aufzählungen",
-  "u": "themen/text-ausrichten-und-aufzaehlungen.html",
-  "s": "Offenes Thema (Word): Absätze ausrichten und eine Liste mit Aufzählungszeichen anlegen.",
-  "k": "word ausrichten blocksatz zentriert aufzählung nummerierung zeilenabstand absatz word"
- },
- {
   "t": "Tabelle in Word erstellen",
   "u": "themen/tabelle-in-word-erstellen.html",
   "s": "Offenes Thema (Word): Eine Tabelle in Word einfügen, ausfüllen und übersichtlich machen.",
@@ -118,12 +154,6 @@
   "u": "themen/serienbrief-felder-auswaehlen.html",
   "s": "Offenes Thema (Word): In einem Serienbrief die Felder aus einer Liste einfügen, damit jeder Brief andere Daten bekommt.",
   "k": "word serienbrief seriendruck felder empfänger sendungen vorschau word"
- },
- {
-  "t": "Inhaltsverzeichnis erstellen",
-  "u": "themen/inhaltsverzeichnis-erstellen.html",
-  "s": "Offenes Thema (Word): Für Fortgeschrittene",
-  "k": "word inhaltsverzeichnis überschrift formatvorlage referenzen aktualisieren word"
  },
  {
   "t": "Formatvorlagen nutzen und anpassen",
@@ -150,22 +180,10 @@
   "k": "excel automatisch ausfüllen vervollständigen ausfüllkästchen reihe ziehen excel"
  },
  {
-  "t": "Summe berechnen",
-  "u": "themen/summe-berechnen.html",
-  "s": "Offenes Thema (Excel): Zahlen addieren und die Rechnung von Excel machen lassen.",
-  "k": "excel summe autosumme formel rechnen addieren excel"
- },
- {
   "t": "Zellen formatieren",
   "u": "themen/zellen-formatieren.html",
   "s": "Offenes Thema (Excel): Eine Tabelle mit Rahmen, Farben und Zahlenformat übersichtlich machen.",
   "k": "excel formatieren rahmen füllfarbe währung prozent zahlenformat excel"
- },
- {
-  "t": "Diagramm erstellen",
-  "u": "themen/diagramm-erstellen.html",
-  "s": "Offenes Thema (Excel): Aus einer Tabelle ein einfaches Diagramm machen.",
-  "k": "excel diagramm säulen kreis titel achsen excel"
  },
  {
   "t": "Diagrammarten",
@@ -178,24 +196,6 @@
   "u": "themen/relativer-und-absoluter-bezug.html",
   "s": "Offenes Thema (Excel): Für Fortgeschrittene",
   "k": "excel relativer absoluter bezug dollar f4 formel ziehen excel"
- },
- {
-  "t": "WENN-Funktion",
-  "u": "themen/wenn-funktion.html",
-  "s": "Offenes Thema (Excel): Für Fortgeschrittene",
-  "k": "excel wenn funktion bedingung formel excel"
- },
- {
-  "t": "Daten sortieren und filtern",
-  "u": "themen/sortieren-und-filtern.html",
-  "s": "Offenes Thema (Excel): Für Fortgeschrittene",
-  "k": "excel sortieren filtern daten tabelle excel"
- },
- {
-  "t": "Animation Erscheinen und Verschwinden",
-  "u": "themen/animation-erscheinen-und-verschwinden.html",
-  "s": "Offenes Thema (PowerPoint): Ein Objekt per Klick auf der Folie erscheinen und wieder verschwinden lassen.",
-  "k": "powerpoint animation erscheinen verschwinden eingang ausgang beim klicken reihenfolge powerpoint"
  },
  {
   "t": "Folienübergang",

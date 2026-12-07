@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Daten sortieren und filtern – WIK-Wiki</title>
+<link rel="stylesheet" href="../assets/style.css">
+<script defer src="../assets/wiki.js"></script>
+</head>
+<body>
+<header class="top">
+  <button class="menu" aria-label="Menü" onclick="document.body.classList.toggle('navopen')">☰</button>
+  <a class="brand" href="../index.html">WIK-Wiki</a>
+  <form class="search" role="search" onsubmit="return false">
+    <input id="q" type="search" placeholder="WIK-Wiki durchsuchen" autocomplete="off" aria-label="Suche" data-base="../">
+    <ul id="results" hidden></ul>
+  </form>
+</header>
+<div class="layout">
+<aside class="side" aria-label="Navigation">
+  <a class="logo" href="../index.html"><span class="mark">W</span><span><b>WIK-Wiki</b><small>Das Nachschlagewerk der Klasse 10M</small></span></a>
+  <section><h2>Navigation</h2><ul>
+    <li><a href="../index.html">Hauptseite</a></li>
+    <li><a href="../alle-seiten.html">Alle Seiten</a></li>
+    <li><a href="../offene-themen.html">Offene Themen</a></li>
+    <li><a href="../mitmachen.html">Mitmachen</a></li>
+  </ul></section>
+  <section><h2>Bereiche</h2><ul><li><a href="../kategorie/grundlagen.html">Grundlagen</a></li><li><a href="../kategorie/windows.html">Windows</a></li><li><a href="../kategorie/word.html">Word</a></li><li><a href="../kategorie/excel.html">Excel</a></li><li><a href="../kategorie/powerpoint.html">PowerPoint</a></li><li><a href="../kategorie/bildbearbeitung.html">Bildbearbeitung</a></li><li><a href="../kategorie/gestaltung.html">Gestaltung</a></li><li><a href="../kategorie/kommunikation.html">Kommunikation</a></li></ul></section>
+</aside>
+<main class="content">
+<nav class="tabs" aria-label="Seitenreiter"><ul><li class="on"><a href="sortieren-und-filtern.html">Artikel</a></li><li><a href="sortieren-und-filtern-versionen.html">Versionsgeschichte</a></li></ul></nav>
+<div class="page">
+<h1 class="first">Daten sortieren und filtern</h1>
+<div class="sub">aus dem WIK-Wiki, dem Nachschlagewerk der Klasse 10M</div>
+
+<table class="infobox" aria-label="Infobox">
+<caption>Daten sortieren und filtern</caption>
+<tr><td colspan="2" class="vid"><video controls preload="metadata" poster="assets/sortieren-und-filtern-poster.jpg"><source src="assets/sortieren-und-filtern.mp4" type="video/mp4">Video nicht verfügbar.</video><div class="cap">Erklärvideo, 49 Sekunden, mit Ton</div></td></tr>
+<tr><th>Bereich</th><td><a href="../kategorie/excel.html">Excel</a></td></tr>
+<tr><th>Autor</th><td>KM</td></tr>
+<tr><th>Fassung</th><td>v1</td></tr>
+</table>
+
+<p id="ueberblick">Dieses Tutorial zeigt, wie man in Excel eine Tabelle nach Text und Zahlen sortiert und mit einem Filter nur die passenden Zeilen anzeigt. Danach kann man den Filter wieder entfernen und behält den Überblick über seine Daten.</p>
+
+<nav class="toc" aria-label="Inhaltsverzeichnis"><b>Inhaltsverzeichnis</b><ol><li><a href="#ueberblick">Überblick</a></li><li><a href="#anleitung">Anleitung</a></li><li><a href="#fehler">Typische Fehler</a></li></ol></nav>
+
+<h2 id="anleitung"><span class="n">1</span> Anleitung</h2>
+<h3>1. Nach Text und Zahlen sortieren</h3>
+<p>Ich klicke eine Zelle in der Spalte an, die ich sortieren will. Dann wähle ich unter Start „Sortieren und Filtern“ und bei Text „Von A bis Z“ oder bei Zahlen „Von klein nach groß“.</p>
+<figure class="thumb wide"><a href="assets/sortieren-und-filtern-s1.jpg"><img src="assets/sortieren-und-filtern-s1.jpg" alt="Standbild aus dem Video zu Schritt 1" loading="lazy"></a><figcaption>Schritt 1: Nach Text und Zahlen sortieren</figcaption></figure>
+<h3>2. Einen Filter einschalten</h3>
+<p>Ich klicke eine Zelle in der Tabelle an und wähle unter Start „Sortieren und Filtern“ den Eintrag „Filtern“. In der Überschriftenzeile erscheinen kleine Pfeile.</p>
+<figure class="thumb wide"><a href="assets/sortieren-und-filtern-s2.jpg"><img src="assets/sortieren-und-filtern-s2.jpg" alt="Standbild aus dem Video zu Schritt 2" loading="lazy"></a><figcaption>Schritt 2: Einen Filter einschalten</figcaption></figure>
+<h3>3. Nach einer Bedingung filtern</h3>
+<p>Ich klicke den Pfeil der Spalte an, z. B. bei „Preis“, und wähle „Zahlenfilter“ und „Größer als …“. Dann gebe ich den Wert ein und bestätige mit „OK“, es bleiben nur noch die passenden Zeilen sichtbar.</p>
+<figure class="thumb wide"><a href="assets/sortieren-und-filtern-s3.jpg"><img src="assets/sortieren-und-filtern-s3.jpg" alt="Standbild aus dem Video zu Schritt 3" loading="lazy"></a><figcaption>Schritt 3: Nach einer Bedingung filtern</figcaption></figure>
+<h3>4. Den Filter wieder entfernen</h3>
+<p>Ich klicke den Pfeil an und wähle „Filter löschen“, dann sind alle Zeilen wieder da. Mit einem erneuten Klick auf „Filtern“ unter Start verschwinden auch die Pfeile.</p>
+<figure class="thumb wide"><a href="assets/sortieren-und-filtern-s4.jpg"><img src="assets/sortieren-und-filtern-s4.jpg" alt="Standbild aus dem Video zu Schritt 4" loading="lazy"></a><figcaption>Schritt 4: Den Filter wieder entfernen</figcaption></figure>
+
+<h2 id="fehler"><span class="n">2</span> Typische Fehler und Tipps</h2>
+<ul>
+<li>Nur eine Spalte markieren und sortieren: Dann reißen die Zeilen auseinander. Besser nur eine Zelle in der Tabelle anklicken.</li>
+<li>Leere Zeilen oder Spalten in der Tabelle: Excel erkennt dann nur einen Teil der Daten. Lieber lückenlos arbeiten.</li>
+<li>Zeilen scheinen zu fehlen: Ein Filter ist noch eingeschaltet, die Zeilen sind nur ausgeblendet. Filter löschen zeigt alles wieder an.</li>
+</ul>
+
+<div class="catlinks"><b>Kategorien:</b> <a href="../kategorie/excel.html">Excel</a></div>
+
+</div>
+<footer class="foot">Diese Seite wurde zuletzt am 7. Dezember 2026 bearbeitet. Ein Projekt der Klasse 10M.</footer>
+</main>
+</div>
+</body>
+</html>
