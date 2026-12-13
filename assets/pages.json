@@ -240,12 +240,6 @@
   "k": "powerpoint link hyperlink aktionsschaltfläche springen powerpoint"
  },
  {
-  "t": "Bild zuschneiden",
-  "u": "themen/bild-zuschneiden.html",
-  "s": "Offenes Thema (Bildbearbeitung): In Word oder PowerPoint aus einem Bild den Ausschnitt herausschneiden, den man braucht.",
-  "k": "bild zuschneiden ausschneiden ausschnitt bildformat word powerpoint bildbearbeitung"
- },
- {
   "t": "Bild freistellen: Hintergrund entfernen",
   "u": "themen/bild-freistellen.html",
   "s": "Offenes Thema (Bildbearbeitung): In Word oder PowerPoint den Hintergrund eines Bildes entfernen, sodass nur der Gegenstand oder die Person übrig bleibt.",
@@ -268,5 +262,11 @@
   "u": "themen/privatbrief.html",
   "s": "Offenes Thema (Kommunikation): Einen persönlichen Brief schreiben und zeigen, was anders ist als beim Geschäftsbrief.",
   "k": "privatbrief brief persönlich anrede gruß unterschrift datum kommunikation kommunikation"
+ },
+ {
+  "t": "Bild in Word zuschneiden",
+  "u": "bildbearbeitung/bild-in-word-zuschneiden.html",
+  "s": "In diesem Tutorial lernst du, wie du in Microsoft Word störende Bereiche eines Bildes sauber zuschneidest oder das Bild auf ein bestimmtes Seitenverhältnis anpasst.",
+  "k": "bild zuschneiden word bildformat seitenverhältnis bildbearbeitung"
  }
 ]
