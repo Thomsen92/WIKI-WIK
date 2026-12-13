@@ -180,6 +180,12 @@
   "k": "tabelle in word erstellen einfügen spalten zeilen"
  },
  {
+  "t": "Excel automatisch vervollständigen",
+  "u": "excel/automatisch-vervollstaendigen.html",
+  "s": "",
+  "k": "excel automatisch vervollständigen ausfüllkästchen reihe"
+ },
+ {
   "t": "Datei richtig benennen",
   "u": "themen/datei-richtig-benennen.html",
   "s": "Offenes Thema (Windows): Ein Dateiname nach unserer Regel, damit jeder die Datei sofort findet.",
@@ -196,12 +202,6 @@
   "u": "themen/daten-eingeben-und-spalten-anpassen.html",
   "s": "Offenes Thema (Excel): Eine kleine Tabelle eingeben und lesbar machen.",
   "k": "excel zellen eingeben spaltenbreite zeile spalte tabelle excel"
- },
- {
-  "t": "Automatisch vervollständigen",
-  "u": "themen/automatisch-vervollstaendigen.html",
-  "s": "Offenes Thema (Excel): Reihen wie Zahlen, Wochentage oder Monate nicht von Hand tippen, sondern von Excel ausfüllen lassen.",
-  "k": "excel automatisch ausfüllen vervollständigen ausfüllkästchen reihe ziehen excel"
  },
  {
   "t": "Zellen formatieren",
