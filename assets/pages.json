@@ -174,16 +174,16 @@
   "k": "text formatieren: fett, kursiv, unterstrichen"
  },
  {
+  "t": "Tabelle in Word erstellen",
+  "u": "word/tabelle-in-word-erstellen.html",
+  "s": "Hier lernt ihr wie man eine Tabelle in Word einfügt",
+  "k": "tabelle in word erstellen einfügen spalten zeilen"
+ },
+ {
   "t": "Datei richtig benennen",
   "u": "themen/datei-richtig-benennen.html",
   "s": "Offenes Thema (Windows): Ein Dateiname nach unserer Regel, damit jeder die Datei sofort findet.",
   "k": "datei umbenennen dateiname namensregel f2 kürzel version windows"
- },
- {
-  "t": "Tabelle in Word erstellen",
-  "u": "themen/tabelle-in-word-erstellen.html",
-  "s": "Offenes Thema (Word): Eine Tabelle in Word einfügen, ausfüllen und übersichtlich machen.",
-  "k": "word tabelle einfügen zeilen spalten zellen tabellenentwurf rahmen word"
  },
  {
   "t": "Formatvorlagen nutzen und anpassen",
